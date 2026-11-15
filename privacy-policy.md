@@ -1,6 +1,6 @@
 # Privacy Policy — Basha Bazar
 
-**Last updated:** 12 November, 2026
+**Last updated:** 16 November, 2026
 
 Basha Bazar ("the app", "we") helps people find rental houses ("to-lets") on foot in
 Bangladesh. It records the route you walk, lets you pin to-lets you find, and lets you
@@ -117,30 +117,29 @@ To understand how the app is used and where it is confusing or broken, we use
 
 | Data | Detail |
 |---|---|
-| Screens you open and buttons you tap | Screen name and control name only |
+| Screens you open and buttons you tap | Screen name, control name and tap position |
 | The actions you take in the app | Signing in, opening a to-let, saving or deleting a contribution, starting and stopping a walk, scanning a phone number, reporting a listing, syncing — each recorded as counts and yes/no flags |
-| A recording of your screen while using the app | See the masking rules below |
+| A recording of your screen while using the app | See the recording details below |
 | Device and app information | Device model, operating system version, app version, language |
 | Your account id, email and name | So a recording can be linked to your account |
 
-**Screen recordings are masked.** Before anything leaves your device, the app hides:
+**Screen recordings show the app as you see it, without app-configured masking.**
+Recordings sent to PostHog can include:
 
-- every photo, including to-let photos and pictures of signs you scan,
+- photos, including to-let photos and pictures of signs you scan,
 - what you type into rent, contact and details, and the note on a report,
 - contact phone numbers shown on a to-let's page,
 - the name of whoever added a to-let's information,
-- your own name and email on your profile,
-- the exact coordinates of a to-let you are adding.
+- your own name and email on your profile, and your phone number when entered,
+- the exact coordinates of a to-let you are adding or moving.
 
-Labels, buttons and headings in the app are not hidden — without them a recording
-shows nothing we can learn from.
-
-These appear as blank blocks in the recording. What the recording does show is the
-layout you saw, where you tapped, and the map as displayed on your screen — which can
+Recordings also show labels, buttons, headings, the layout you saw, where you
+tapped, and the map as displayed on your screen — which can
 reveal the area you were in while using the app.
 
-App events never include a rent amount, a phone number, a photo, free text you wrote,
-or your coordinates.
+Structured app events never include a rent amount, a phone number, a photo, free
+text you wrote, or your coordinates. Screen recordings can include these when
+they are visible in the app. Previously recorded masked content stays masked.
 
 We use this only to improve the app. It is never shared with an advertising network
 and we do not sell it. Measuring ad installs is a separate thing, described next.
@@ -167,6 +166,36 @@ AppsFlyer no events of its own at all, and we have not enabled any.
 
 You can delete or reset your advertising ID, or opt out of ads personalisation, in
 Android settings — see section 9.
+
+### Ads shown in the app
+
+The app shows ads, served by **Google AdMob**, to help pay for running it: a small
+banner at the top of the map, an ad card on to-let pages and in to-let lists, and
+occasionally a full-screen ad — after every few to-lets you open, or when you finish
+a walk of 1 km or more. **No ads are shown while a walk is recording.**
+
+To choose and show an ad, and to count views and taps, Google's ads software in the
+app collects and sends to Google:
+
+- your device's **advertising ID**,
+- your **IP address**, from which Google estimates an **approximate location**
+  (roughly the city) — the app never gives Google your GPS location or your route,
+- **interactions with the ads** — which ad was shown, whether you tapped it, and
+  how long a video ad played,
+- device information and diagnostics: device model, OS version, app version, and
+  crash or performance information about the ads software.
+
+Google may use this to show you **personalised ads** — ads chosen using what it knows
+about your device's interests — unless you opt out (section 9). Google's use of this
+data is governed by Google's own privacy policy:
+https://policies.google.com/technologies/partner-sites
+
+**Nothing you enter in the app goes to Google for ads** — not a to-let, a rent amount,
+a phone number, a photo, a note, a trail, or your account details.
+
+An ad is clearly labelled **"Ad" / "বিজ্ঞাপন"**. Tapping an ad opens the advertiser's
+page or store listing; what happens there is the advertiser's responsibility, not
+ours.
 
 ---
 
@@ -209,7 +238,7 @@ to other users.
 | Public to-let contributions and their photos | All users, and anyone using the app's public data |
 | Private to-let contributions | Only you |
 | Your scan history and scanned images | Only you and us |
-| Your usage events and masked screen recordings | Only you and us (held by PostHog on our behalf) |
+| Your usage events and screen recordings | Only you and us (held by PostHog on our behalf) |
 | Your flat alerts and push token | Only you and us |
 | Which to-lets you opened | Only us. All users see only how many people viewed each to-let |
 | Your reports | Only you and us. Other users see only the count per reason |
@@ -253,14 +282,16 @@ Sub-processors:
 | Google (Gemini API) | Phone-number scanning | Photos you choose to scan |
 | Google (Play services, SMS Retriever) | Handing the verification SMS to the app on Android | The one verification message, on your device |
 | Expo and Google (Firebase Cloud Messaging) | Delivering notifications | Push token and the notification text |
-| PostHog | Usage analytics and masked session recordings | Screens, taps, app events, device info, your account id/email/name |
+| PostHog | Usage analytics and session recordings | Visible screen content (including photos, listing data and personal details), tap positions, app events, device info, your account id/email/name |
 | AppsFlyer | Measuring which ad produced an install | Advertising ID, device and install information, IP address |
 | Meta (Facebook/Instagram) | Reporting installs produced by ads we ran | Advertising ID and the install event, via AppsFlyer |
+| Google (AdMob) | Showing ads in the app, measuring and preventing fraud on them | Advertising ID, IP address and approximate location, ad interactions, device info and diagnostics |
 
 We advertise the app on Meta, and share the install measurement described in
-section 1 with AppsFlyer and the ad network. That is the only data we share for
-advertising: nothing you enter in the app, and no location, ever goes to an ad
-network. **We do not sell your personal data.** We may publish anonymous aggregate
+section 1 with AppsFlyer and the ad network. The app also shows ads from Google
+AdMob, which receives the device and ad data described in section 1 ("Ads shown in
+the app"). That is the only data shared for advertising: nothing you enter in the
+app, and never your GPS location or route, goes to an ad network. **We do not sell your personal data.** We may publish anonymous aggregate
 statistics derived from public contributions — see section 6.
 
 ---
@@ -327,6 +358,8 @@ this, and are not used for statistics that we publish, share or sell.
   set on our AppsFlyer account. It is tied to an advertising ID, not to your account,
   so deleting your account does not delete it; resetting your advertising ID breaks
   the link to your device.
+- **Ad data is held separately, by Google**, under Google's own retention periods.
+  Like install measurement it is tied to an advertising ID, not to your account.
 
 ---
 
@@ -361,9 +394,12 @@ To delete individual items instead, delete the contribution or trail in the app.
 - **Usage analytics and screen recording** — there is no in-app switch for this yet.
   Email tasmirolislam@gmail.com to be excluded, and we will stop recording your
   sessions and delete what has already been collected.
-- **Advertising ID** — Android **Settings → Privacy → Ads** lets you delete or reset
-  your advertising ID and opt out of ads personalisation. Delete it and install
-  measurement can no longer identify your device.
+- **Advertising ID and personalised ads** — Android **Settings → Privacy → Ads**
+  lets you delete or reset your advertising ID and opt out of ads personalisation.
+  Delete it and install measurement can no longer identify your device, and the ads
+  you see in the app are no longer personalised — you still see ads, just not ones
+  chosen from your interests. You can also manage Google's ad settings at
+  https://myadcenter.google.com.
 
 You can revoke any permission at any time in Android or iOS settings.
 
