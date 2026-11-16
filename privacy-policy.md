@@ -9,7 +9,7 @@ share what you find with other users.
 This policy explains exactly what the app collects, why, where it is stored, who can
 see it, and how to delete it.
 
-**Contact:** tasmirolislam@gmail.com
+**Contact:** tajmirul@bashabazar.com
 **Developer:** Tajmirul Islam
 
 ---
@@ -32,12 +32,11 @@ anonymous use.
 
 ### Contacting you
 
-We may contact you by **email or by your verified phone number** (call, SMS or
-WhatsApp) to ask about your experience, collect feedback, or help with a problem, so
+We may contact you by **email or by your verified phone number** to ask about your experience, collect feedback, or help with a problem, so
 we can improve the product. We use these contact details for that purpose only. We do
 not send marketing or advertising, and we do not pass your email or phone number to
 anyone for their own use. If you would rather not be contacted, tell us at
-tasmirolislam@gmail.com and we will stop.
+tajmirul@bashabazar.com and we will stop.
 
 ### Phone verification
 
@@ -221,7 +220,7 @@ street — and do not enter it if you have been asked not to share it.
 
 If you are the owner of a phone number published in the app and want it removed,
 report the to-let in the app as **"Wrong number"**: the number is removed from it
-immediately. You can also contact us at tasmirolislam@gmail.com and we will remove it.
+immediately. You can also contact us at tajmirul@bashabazar.com and we will remove it.
 
 ---
 
@@ -381,10 +380,10 @@ your recorded routes, and your scan history. It cannot be undone.
 
 **Analytics and screen recordings are not covered by that button.** They live with
 PostHog rather than in our database, so deleting your account does not erase them.
-Email tasmirolislam@gmail.com and we will delete the analytics profile and recordings
+Email tajmirul@bashabazar.com and we will delete the analytics profile and recordings
 linked to your account.
 
-**By request:** email tasmirolislam@gmail.com, or use the form at
+**By request:** email tajmirul@bashabazar.com, or use the form at
 https://tajmirul.github.io/basha-bazar-legal/delete-account. We will confirm your identity and delete your data.
 
 To delete individual items instead, delete the contribution or trail in the app.
@@ -402,7 +401,7 @@ To delete individual items instead, delete the contribution or trail in the app.
   also the switch that controls whether a contribution counts towards the aggregate
   statistics described in section 6.
 - **Usage analytics and screen recording** — there is no in-app switch for this yet.
-  Email tasmirolislam@gmail.com to be excluded, and we will stop recording your
+  Email tajmirul@bashabazar.com to be excluded, and we will stop recording your
   sessions and delete what has already been collected.
 - **Advertising ID and personalised ads** — Android **Settings → Privacy → Ads**
   lets you delete or reset your advertising ID and opt out of ads personalisation.
@@ -429,7 +428,7 @@ No system is perfectly secure, and we cannot guarantee absolute security.
 
 The app is not intended for children. You must be 18 or older to use it. We do not
 knowingly collect data from children. If you believe a child has provided us data,
-contact tasmirolislam@gmail.com.
+contact tajmirul@bashabazar.com.
 
 ---
 
