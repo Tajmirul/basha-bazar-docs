@@ -30,6 +30,15 @@ When you sign in with Google we receive and store:
 There is no other way to use the app — an account is required, and we do not support
 anonymous use.
 
+### Contacting you
+
+We may contact you by **email or by your verified phone number** (call, SMS or
+WhatsApp) to ask about your experience, collect feedback, or help with a problem, so
+we can improve the product. We use these contact details for that purpose only. We do
+not send marketing or advertising, and we do not pass your email or phone number to
+anyone for their own use. If you would rather not be contacted, tell us at
+tasmirolislam@gmail.com and we will stop.
+
 ### Phone verification
 
 Before you can use the app you verify a Bangladeshi mobile number. We send a one-time
@@ -46,9 +55,10 @@ which passes the app only the one message that carries our code and a tag identi
 this app. The app does **not** get permission to read your other text messages, and
 you are not asked for it. You can always type the code instead.
 
-We use your number only to verify your account and to protect other users from abuse.
-We do not send you marketing messages and do not share your number with other users,
-advertisers or anyone else except sms.net.bd, which delivers the code.
+We use your number to verify your account, to protect other users from abuse, and to
+contact you about your use of the app (see *Contacting you* below). We do not send you
+marketing messages and do not share your number with other users, advertisers or anyone
+else except sms.net.bd, which delivers the code.
 
 ### Location
 
