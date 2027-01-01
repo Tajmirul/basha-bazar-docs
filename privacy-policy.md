@@ -1,6 +1,6 @@
 # Privacy Policy — Basha Bazar
 
-**Last updated:** 16 November, 2026
+**Last updated:** 1 January, 2027
 
 Basha Bazar ("the app", "we") helps people find rental houses ("to-lets") on foot in
 Bangladesh. It records the route you walk, lets you pin to-lets you find, and lets you
@@ -114,6 +114,22 @@ A **"Wrong number"** report works straight away: the phone numbers on that to-le
 removed from it, and cannot be added back to it. We keep a copy of the removed number
 and of who added it, visible only to us, in case the listing was abuse.
 
+### Payment forms on our website
+
+If you pay for Pro (bashabazar.com/pro) or for our flat search service
+(bashabazar.com/find-a-flat), we store what you send in the forms: the bKash
+transaction id, the payment screenshot, and
+
+- for Pro, your account email,
+- for the flat search, your name, mobile number and the flat you need (area, rent,
+  rooms, family or bachelor, move-in date and anything else you write). We store this
+  when you ask, before any payment, with what we agree on when we call you.
+
+We use it to check the payment, to give you what you paid for and to contact you about
+it. Only we can see it. For the flat search we text you a link to your own payment
+page: our SMS provider handles that message, and anyone you give the link to can see your
+name and the flat you need, but not your number. We never ask for your bKash PIN.
+
 ### Device storage
 
 The app keeps a local database on your device holding pending changes that have not yet
@@ -121,8 +137,8 @@ been uploaded, so it works offline. This is removed when you uninstall the app.
 
 ### Usage analytics and session recording
 
-To understand how the app is used and where it is confusing or broken, we use
-**PostHog**. It collects:
+To understand how the app and our website are used, and where they are confusing or
+broken, we use **PostHog**. In the app it collects:
 
 | Data | Detail |
 |---|---|
@@ -150,7 +166,18 @@ Structured app events never include a rent amount, a phone number, a photo, free
 text you wrote, or your coordinates. Screen recordings can include these when
 they are visible in the app. Previously recorded masked content stays masked.
 
-We use this only to improve the app. It is never shared with an advertising network
+**Our website (bashabazar.com) is recorded too.** On every public page PostHog collects
+the pages you open, what you tap, a recording of the page as you see it, your browser
+and device type, and your approximate location from your IP address. Nothing is hidden
+in these recordings, so they include what you type in our forms: your name, mobile
+number, email, the flat you need, and the bKash transaction id and the file name of the
+payment screenshot. To recognise you on a later visit, PostHog keeps an identifier in
+your browser's cookies and storage.
+
+When you open our website from the app, the visit is linked to your app account. The
+flat search page opens inside the app, and is part of the same recording.
+
+We use the analytics only to improve the app and the website. It is never shared with an advertising network
 and we do not sell it. Measuring ad installs is a separate thing, described next.
 
 ### Advertising and install measurement
@@ -291,7 +318,7 @@ Sub-processors:
 | Google (Gemini API) | Phone-number scanning | Photos you choose to scan |
 | Google (Play services, SMS Retriever) | Handing the verification SMS to the app on Android | The one verification message, on your device |
 | Expo and Google (Firebase Cloud Messaging) | Delivering notifications | Push token and the notification text |
-| PostHog | Usage analytics and session recordings | Visible screen content (including photos, listing data and personal details), tap positions, app events, device info, your account id/email/name |
+| PostHog | Usage analytics and session recordings | Visible content of the app and of our website (including photos, listing data, personal details and what you type in our forms), tap positions, events, device and browser info, your account id/email/name |
 | AppsFlyer | Measuring which ad produced an install | Advertising ID, device and install information, IP address |
 | Meta (Facebook/Instagram) | Reporting installs produced by ads we ran | Advertising ID and the install event, via AppsFlyer |
 | Google (AdMob) | Showing ads in the app, measuring and preventing fraud on them | Advertising ID, IP address and approximate location, ad interactions, device info and diagnostics |
@@ -400,7 +427,8 @@ To delete individual items instead, delete the contribution or trail in the app.
 - **Public or private** — set per contribution, and changeable afterwards. This is
   also the switch that controls whether a contribution counts towards the aggregate
   statistics described in section 6.
-- **Usage analytics and screen recording** — there is no in-app switch for this yet.
+- **Usage analytics and screen recording, in the app and on our website** — there is no
+  switch for this yet.
   Email tajmirul@bashabazar.com to be excluded, and we will stop recording your
   sessions and delete what has already been collected.
 - **Advertising ID and personalised ads** — Android **Settings → Privacy → Ads**
